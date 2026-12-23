@@ -1,0 +1,6 @@
+{
+  "name": "CHAYAKKADA",
+  "description": "CHAYAKKADA by PROXGAMER — A playable 3D online multiplayer Kerala village life and tea shop simulation game.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
